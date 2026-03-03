@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduTrackr | Admin Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <div class="overlay" id="overlay"></div>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">Edu<span>Trackr</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Landing Page</a></li>
+        <li><a href="admin-dashboard.html">Admin Dashboard</a></li>
+        <li><a href="student-dashboard.html">Student Dashboard</a></li>
+        <li><a href="student-list.html">Student List</a></li>
+        <li><a href="add-student.html">Add Student</a></li>
+        <li><a href="attendance-calendar.html">Attendance Calendar</a></li>
+        <li><a href="mark-attendance.html">Mark Attendance</a></li>
+        <li><a href="subjects.html">Subjects</a></li>
+        <li><a href="marks-entry.html">Marks Entry</a></li>
+        <li><a href="performance-analytics.html">Performance Analytics</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="help.html">Help</a></li>
+        <li><a href="login.html">Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn">Menu</button>
+        <strong>Admin Dashboard</strong>
+        <div class="top-actions">
+          <span class="badge">Academic Year 2025-26</span>
+        </div>
+      </header>
+
+      <section class="content">
+        <section class="hero">
+          <h1>Welcome, Administrator</h1>
+          <p>Monitor attendance compliance, marks submission, and department-level performance from one place.</p>
+          <div class="btn-row">
+            <a class="btn" href="reports.html">Generate Report</a>
+            <a class="btn secondary" href="add-student.html">Add New Student</a>
+          </div>
+        </section>
+
+        <section class="grid cols-3">
+          <article class="card">
+            <p class="muted">Total Students</p>
+            <p class="metric">1,248</p>
+            <span class="chip success">+32 this term</span>
+          </article>
+          <article class="card">
+            <p class="muted">Today Attendance</p>
+            <p class="metric">93.4%</p>
+            <span class="chip success">Healthy</span>
+          </article>
+          <article class="card">
+            <p class="muted">Pending Marks Upload</p>
+            <p class="metric">7 Classes</p>
+            <span class="chip warn">Action Needed</span>
+          </article>
+        </section>
+
+        <section class="card">
+          <h3>Recent Activity</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Timestamp</th>
+                <th>User</th>
+                <th>Action</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Timestamp">09:12 AM</td>
+                <td data-label="User">Mrs. Iyer</td>
+                <td data-label="Action">Uploaded marks for Grade 10 Science</td>
+                <td data-label="Status"><span class="chip success">Completed</span></td>
+              </tr>
+              <tr>
+                <td data-label="Timestamp">08:45 AM</td>
+                <td data-label="User">Mr. Rao</td>
+                <td data-label="Action">Attendance marked for Grade 8B</td>
+                <td data-label="Status"><span class="chip success">Completed</span></td>
+              </tr>
+              <tr>
+                <td data-label="Timestamp">Yesterday</td>
+                <td data-label="User">System</td>
+                <td data-label="Action">Weekly analytics report generated</td>
+                <td data-label="Status"><span class="chip warn">Shared</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

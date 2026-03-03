@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduTrackr | Student List</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <div class="overlay" id="overlay"></div>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">Edu<span>Trackr</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Landing Page</a></li>
+        <li><a href="admin-dashboard.html">Admin Dashboard</a></li>
+        <li><a href="student-dashboard.html">Student Dashboard</a></li>
+        <li><a href="student-list.html">Student List</a></li>
+        <li><a href="add-student.html">Add Student</a></li>
+        <li><a href="attendance-calendar.html">Attendance Calendar</a></li>
+        <li><a href="mark-attendance.html">Mark Attendance</a></li>
+        <li><a href="subjects.html">Subjects</a></li>
+        <li><a href="marks-entry.html">Marks Entry</a></li>
+        <li><a href="performance-analytics.html">Performance Analytics</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="help.html">Help</a></li>
+        <li><a href="login.html">Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn">Menu</button>
+        <strong>Student List</strong>
+        <div class="top-actions">
+          <a class="btn" href="add-student.html">Add Student</a>
+        </div>
+      </header>
+
+      <section class="content">
+        <section class="card">
+          <h3>Search & Filter</h3>
+          <div class="form-row">
+            <div>
+              <label for="searchName">Student Name / ID</label>
+              <input id="searchName" type="text" placeholder="Search by name or roll number" />
+            </div>
+            <div>
+              <label for="classFilter">Class</label>
+              <select id="classFilter">
+                <option>All Classes</option>
+                <option>Grade 8</option>
+                <option>Grade 9</option>
+                <option>Grade 10</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h3>Registered Students</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Roll No</th>
+                <th>Name</th>
+                <th>Class</th>
+                <th>Attendance</th>
+                <th>Average Marks</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Roll No">G10-014</td>
+                <td data-label="Name">Aarav Sharma</td>
+                <td data-label="Class">Grade 10A</td>
+                <td data-label="Attendance">95%</td>
+                <td data-label="Average Marks">84</td>
+                <td data-label="Status"><span class="chip success">On Track</span></td>
+              </tr>
+              <tr>
+                <td data-label="Roll No">G10-029</td>
+                <td data-label="Name">Diya Nair</td>
+                <td data-label="Class">Grade 10A</td>
+                <td data-label="Attendance">88%</td>
+                <td data-label="Average Marks">76</td>
+                <td data-label="Status"><span class="chip warn">Monitor</span></td>
+              </tr>
+              <tr>
+                <td data-label="Roll No">G09-017</td>
+                <td data-label="Name">Karan Patel</td>
+                <td data-label="Class">Grade 9B</td>
+                <td data-label="Attendance">79%</td>
+                <td data-label="Average Marks">68</td>
+                <td data-label="Status"><span class="chip danger">At Risk</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
+

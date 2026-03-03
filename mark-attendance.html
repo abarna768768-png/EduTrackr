@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduTrackr | Mark Attendance</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <div class="overlay" id="overlay"></div>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">Edu<span>Trackr</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Landing Page</a></li>
+        <li><a href="admin-dashboard.html">Admin Dashboard</a></li>
+        <li><a href="student-dashboard.html">Student Dashboard</a></li>
+        <li><a href="student-list.html">Student List</a></li>
+        <li><a href="add-student.html">Add Student</a></li>
+        <li><a href="attendance-calendar.html">Attendance Calendar</a></li>
+        <li><a href="mark-attendance.html">Mark Attendance</a></li>
+        <li><a href="subjects.html">Subjects</a></li>
+        <li><a href="marks-entry.html">Marks Entry</a></li>
+        <li><a href="performance-analytics.html">Performance Analytics</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="help.html">Help</a></li>
+        <li><a href="login.html">Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn">Menu</button>
+        <strong>Mark Attendance</strong>
+        <div class="top-actions">
+          <span class="badge">Teacher View</span>
+        </div>
+      </header>
+
+      <section class="content">
+        <section class="card">
+          <h3>Class Selection</h3>
+          <div class="form-row">
+            <div>
+              <label for="class">Class</label>
+              <select id="class">
+                <option>Grade 10A</option>
+                <option>Grade 10B</option>
+                <option>Grade 9A</option>
+              </select>
+            </div>
+            <div>
+              <label for="date">Date</label>
+              <input id="date" type="date" />
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h3>Student Attendance Sheet</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Roll No</th>
+                <th>Name</th>
+                <th>Status</th>
+                <th>Remarks</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Roll No">G10-011</td>
+                <td data-label="Name">Riya Kapoor</td>
+                <td data-label="Status">
+                  <select>
+                    <option>Present</option>
+                    <option>Absent</option>
+                  </select>
+                </td>
+                <td data-label="Remarks"><input type="text" placeholder="Optional" /></td>
+              </tr>
+              <tr>
+                <td data-label="Roll No">G10-014</td>
+                <td data-label="Name">Aarav Sharma</td>
+                <td data-label="Status">
+                  <select>
+                    <option>Present</option>
+                    <option>Absent</option>
+                  </select>
+                </td>
+                <td data-label="Remarks"><input type="text" placeholder="Optional" /></td>
+              </tr>
+              <tr>
+                <td data-label="Roll No">G10-029</td>
+                <td data-label="Name">Diya Nair</td>
+                <td data-label="Status">
+                  <select>
+                    <option>Absent</option>
+                    <option>Present</option>
+                  </select>
+                </td>
+                <td data-label="Remarks"><input type="text" placeholder="Medical leave" /></td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="btn-row" style="margin-top: 12px;">
+            <button class="btn" type="button">Save Attendance</button>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
+

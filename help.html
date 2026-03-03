@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduTrackr | Help</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <div class="overlay" id="overlay"></div>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">Edu<span>Trackr</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Landing Page</a></li>
+        <li><a href="admin-dashboard.html">Admin Dashboard</a></li>
+        <li><a href="student-dashboard.html">Student Dashboard</a></li>
+        <li><a href="student-list.html">Student List</a></li>
+        <li><a href="add-student.html">Add Student</a></li>
+        <li><a href="attendance-calendar.html">Attendance Calendar</a></li>
+        <li><a href="mark-attendance.html">Mark Attendance</a></li>
+        <li><a href="subjects.html">Subjects</a></li>
+        <li><a href="marks-entry.html">Marks Entry</a></li>
+        <li><a href="performance-analytics.html">Performance Analytics</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="help.html">Help</a></li>
+        <li><a href="login.html">Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn">Menu</button>
+        <strong>Help & Support</strong>
+        <div class="top-actions">
+          <span class="badge">24/7 Support</span>
+        </div>
+      </header>
+
+      <section class="content">
+        <section class="hero">
+          <h1>Need Assistance?</h1>
+          <p>Find quick answers for common tasks and contact support if you're blocked.</p>
+        </section>
+
+        <section class="grid cols-2">
+          <article class="card">
+            <h3>Frequently Asked Questions</h3>
+            <p><strong>How do I mark attendance?</strong></p>
+            <p class="muted" style="margin-bottom: 10px;">Use the Mark Attendance page, choose class/date, and submit statuses.</p>
+            <p><strong>How can I download reports?</strong></p>
+            <p class="muted" style="margin-bottom: 10px;">Go to Reports, select report type and range, then export as PDF/CSV.</p>
+            <p><strong>How do students view progress?</strong></p>
+            <p class="muted">Students can track attendance and marks on Student Dashboard and Analytics pages.</p>
+          </article>
+
+          <article class="card">
+            <h3>Contact Support</h3>
+            <form class="form">
+              <div>
+                <label for="issueType">Issue Type</label>
+                <select id="issueType">
+                  <option>Login Problem</option>
+                  <option>Data Mismatch</option>
+                  <option>Report Generation</option>
+                </select>
+              </div>
+              <div>
+                <label for="message">Message</label>
+                <textarea id="message" placeholder="Describe your issue"></textarea>
+              </div>
+              <button class="btn" type="button">Submit Ticket</button>
+            </form>
+          </article>
+        </section>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

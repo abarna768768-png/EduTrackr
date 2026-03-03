@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduTrackr | Attendance Calendar</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <div class="overlay" id="overlay"></div>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">Edu<span>Trackr</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Landing Page</a></li>
+        <li><a href="admin-dashboard.html">Admin Dashboard</a></li>
+        <li><a href="student-dashboard.html">Student Dashboard</a></li>
+        <li><a href="student-list.html">Student List</a></li>
+        <li><a href="add-student.html">Add Student</a></li>
+        <li><a href="attendance-calendar.html">Attendance Calendar</a></li>
+        <li><a href="mark-attendance.html">Mark Attendance</a></li>
+        <li><a href="subjects.html">Subjects</a></li>
+        <li><a href="marks-entry.html">Marks Entry</a></li>
+        <li><a href="performance-analytics.html">Performance Analytics</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="help.html">Help</a></li>
+        <li><a href="login.html">Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn">Menu</button>
+        <strong>Attendance Calendar</strong>
+        <div class="top-actions">
+          <span class="badge">March 2026</span>
+        </div>
+      </header>
+
+      <section class="content">
+        <section class="card">
+          <h3>Monthly Attendance View</h3>
+          <p class="muted" style="margin-bottom: 12px;">Green = Present, Red = Absent</p>
+          <div class="calendar">
+            <div class="day">1</div>
+            <div class="day present">2</div>
+            <div class="day present">3</div>
+            <div class="day present">4</div>
+            <div class="day absent">5</div>
+            <div class="day present">6</div>
+            <div class="day present">7</div>
+            <div class="day present">8</div>
+            <div class="day present">9</div>
+            <div class="day present">10</div>
+            <div class="day present">11</div>
+            <div class="day present">12</div>
+            <div class="day absent">13</div>
+            <div class="day present">14</div>
+            <div class="day present">15</div>
+            <div class="day present">16</div>
+            <div class="day present">17</div>
+            <div class="day present">18</div>
+            <div class="day present">19</div>
+            <div class="day present">20</div>
+            <div class="day present">21</div>
+            <div class="day present">22</div>
+            <div class="day present">23</div>
+            <div class="day present">24</div>
+            <div class="day present">25</div>
+            <div class="day absent">26</div>
+            <div class="day present">27</div>
+            <div class="day present">28</div>
+            <div class="day present">29</div>
+            <div class="day present">30</div>
+            <div class="day present">31</div>
+          </div>
+        </section>
+
+        <section class="grid cols-3">
+          <article class="card">
+            <p class="muted">Present Days</p>
+            <p class="metric">25</p>
+          </article>
+          <article class="card">
+            <p class="muted">Absent Days</p>
+            <p class="metric">3</p>
+          </article>
+          <article class="card">
+            <p class="muted">Monthly Attendance</p>
+            <p class="metric">89.2%</p>
+          </article>
+        </section>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
+

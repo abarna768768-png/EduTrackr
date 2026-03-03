@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduTrackr | Reports</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <div class="overlay" id="overlay"></div>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">Edu<span>Trackr</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Landing Page</a></li>
+        <li><a href="admin-dashboard.html">Admin Dashboard</a></li>
+        <li><a href="student-dashboard.html">Student Dashboard</a></li>
+        <li><a href="student-list.html">Student List</a></li>
+        <li><a href="add-student.html">Add Student</a></li>
+        <li><a href="attendance-calendar.html">Attendance Calendar</a></li>
+        <li><a href="mark-attendance.html">Mark Attendance</a></li>
+        <li><a href="subjects.html">Subjects</a></li>
+        <li><a href="marks-entry.html">Marks Entry</a></li>
+        <li><a href="performance-analytics.html">Performance Analytics</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="help.html">Help</a></li>
+        <li><a href="login.html">Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn">Menu</button>
+        <strong>Reports</strong>
+        <div class="top-actions">
+          <span class="badge">Download Center</span>
+        </div>
+      </header>
+
+      <section class="content">
+        <section class="card">
+          <h3>Generate New Report</h3>
+          <div class="form-row">
+            <div>
+              <label for="reportType">Report Type</label>
+              <select id="reportType">
+                <option>Attendance Summary</option>
+                <option>Marks Summary</option>
+                <option>Student Progress Card</option>
+              </select>
+            </div>
+            <div>
+              <label for="dateRange">Date Range</label>
+              <input id="dateRange" type="month" />
+            </div>
+          </div>
+          <div class="btn-row">
+            <button class="btn" type="button">Generate PDF</button>
+            <button class="btn secondary" type="button">Generate CSV</button>
+          </div>
+        </section>
+
+        <section class="card">
+          <h3>Recent Reports</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Report Name</th>
+                <th>Created By</th>
+                <th>Created On</th>
+                <th>Format</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Report Name">Grade 10 Attendance - Feb</td>
+                <td data-label="Created By">Admin</td>
+                <td data-label="Created On">2026-03-01</td>
+                <td data-label="Format">PDF</td>
+                <td data-label="Status"><span class="chip success">Ready</span></td>
+              </tr>
+              <tr>
+                <td data-label="Report Name">Unit Test Marks - Grade 9</td>
+                <td data-label="Created By">Mrs. Menon</td>
+                <td data-label="Created On">2026-02-28</td>
+                <td data-label="Format">CSV</td>
+                <td data-label="Status"><span class="chip success">Ready</span></td>
+              </tr>
+              <tr>
+                <td data-label="Report Name">Risk Students Summary</td>
+                <td data-label="Created By">System</td>
+                <td data-label="Created On">2026-02-27</td>
+                <td data-label="Format">PDF</td>
+                <td data-label="Status"><span class="chip warn">Shared</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
+

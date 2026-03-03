@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduTrackr | Login</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <section class="auth-wrap">
+    <div class="auth-card">
+      <h1 style="margin-bottom: 8px;">Welcome Back</h1>
+      <p class="muted" style="margin-bottom: 18px;">Sign in to continue to your EduTrackr workspace.</p>
+      <form class="form" id="loginForm" novalidate>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="teacher@school.edu" required />
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input id="password" type="password" placeholder="Enter password" required />
+        </div>
+        <p id="loginError" class="muted" style="color: #b91c1c; display: none;"></p>
+        <button class="btn" type="submit">Login</button>
+      </form>
+      <p class="center muted" style="margin-top: 12px;">
+        New user? <a class="link" href="signup.html">Create an account</a>
+      </p>
+      <p class="center muted" style="margin-top: 10px;">
+        <a class="link" href="index.html">Back to landing page</a>
+      </p>
+    </div>
+  </section>
+  <script src="app.js"></script>
+</body>
+</html>

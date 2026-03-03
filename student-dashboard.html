@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduTrackr | Student Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <div class="overlay" id="overlay"></div>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">Edu<span>Trackr</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Landing Page</a></li>
+        <li><a href="admin-dashboard.html">Admin Dashboard</a></li>
+        <li><a href="student-dashboard.html">Student Dashboard</a></li>
+        <li><a href="student-list.html">Student List</a></li>
+        <li><a href="add-student.html">Add Student</a></li>
+        <li><a href="attendance-calendar.html">Attendance Calendar</a></li>
+        <li><a href="mark-attendance.html">Mark Attendance</a></li>
+        <li><a href="subjects.html">Subjects</a></li>
+        <li><a href="marks-entry.html">Marks Entry</a></li>
+        <li><a href="performance-analytics.html">Performance Analytics</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="help.html">Help</a></li>
+        <li><a href="login.html">Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn">Menu</button>
+        <strong>Student Dashboard</strong>
+        <div class="top-actions">
+          <span class="badge">Term 2</span>
+        </div>
+      </header>
+
+      <section class="content">
+        <section class="hero">
+          <h1>Hello, Aarav</h1>
+          <p>Track your attendance, subject-wise marks, and progress goals in real time.</p>
+          <div class="btn-row">
+            <a class="btn" href="attendance-calendar.html">View Attendance</a>
+            <a class="btn secondary" href="performance-analytics.html">Open Analytics</a>
+          </div>
+        </section>
+
+        <section class="grid cols-3">
+          <article class="card">
+            <p class="muted">Attendance Rate</p>
+            <p class="metric">95%</p>
+            <span class="chip success">Excellent</span>
+          </article>
+          <article class="card">
+            <p class="muted">Average Marks</p>
+            <p class="metric">84.2</p>
+            <span class="chip success">Above Class Avg</span>
+          </article>
+          <article class="card">
+            <p class="muted">Improvement Areas</p>
+            <p class="metric">2 Subjects</p>
+            <span class="chip warn">Math, Physics</span>
+          </article>
+        </section>
+
+        <section class="grid cols-2">
+          <article class="card">
+            <h3>Subject Performance Snapshot</h3>
+            <div class="bars">
+              <div class="bar">
+                <strong>English</strong>
+                <div class="bar-track"><div class="bar-fill" style="width: 90%;"></div></div>
+              </div>
+              <div class="bar">
+                <strong>Math</strong>
+                <div class="bar-track"><div class="bar-fill" style="width: 74%;"></div></div>
+              </div>
+              <div class="bar">
+                <strong>Science</strong>
+                <div class="bar-track"><div class="bar-fill" style="width: 82%;"></div></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Upcoming Reminders</h3>
+            <p class="muted">Fri: Unit Test - Mathematics</p>
+            <p class="muted">Mon: Chemistry Assignment Submission</p>
+            <p class="muted">Wed: Parent-Teacher Interaction</p>
+          </article>
+        </section>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
